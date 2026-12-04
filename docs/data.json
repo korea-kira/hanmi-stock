@@ -1,5 +1,5 @@
 {
-  "collected_at_utc": "2026-12-04T13:07:23.233230+00:00",
+  "collected_at_utc": "2026-12-04T22:21:19.823392+00:00",
   "market_data_provider": "Yahoo Finance via yfinance (unofficial, may be delayed)",
   "stocks": [
     {
@@ -62,26 +62,26 @@
     {
       "symbol": "^KS11",
       "name": "코스피",
-      "last_price": 5241.5498,
+      "last_price": 5518.27,
       "price_date": "2026-12-04",
       "signal": "상승 관심",
       "score": 2,
       "validation": {
         "status": "검증 가능",
-        "samples": 118,
-        "hit_rate": 55.1,
-        "mean_absolute_error_pct": 3.69,
+        "samples": 117,
+        "hit_rate": 55.6,
+        "mean_absolute_error_pct": 3.65,
         "horizon_trading_days": 5,
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 731,
+      "data_points": 730,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     },
     {
       "symbol": "^KQ11",
       "name": "코스닥",
-      "last_price": 711.39,
+      "last_price": 756.13,
       "price_date": "2026-12-04",
       "signal": "상승 관심",
       "score": 2,
@@ -94,21 +94,21 @@
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 731,
+      "data_points": 730,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     },
     {
       "symbol": "AAPL",
       "name": "애플",
-      "last_price": 346.85,
-      "price_date": "2026-12-03",
-      "signal": "하락 위험",
-      "score": -2,
+      "last_price": 345.87,
+      "price_date": "2026-12-04",
+      "signal": "관망",
+      "score": 0,
       "validation": {
         "status": "검증 가능",
-        "samples": 115,
-        "hit_rate": 52.2,
-        "mean_absolute_error_pct": 2.96,
+        "samples": 114,
+        "hit_rate": 56.1,
+        "mean_absolute_error_pct": 3.11,
         "horizon_trading_days": 5,
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
@@ -119,15 +119,15 @@
     {
       "symbol": "MSFT",
       "name": "마이크로소프트",
-      "last_price": 467.11,
-      "price_date": "2026-12-03",
+      "last_price": 450.0,
+      "price_date": "2026-12-04",
       "signal": "하락 위험",
       "score": -4,
       "validation": {
         "status": "검증 가능",
-        "samples": 117,
-        "hit_rate": 48.7,
-        "mean_absolute_error_pct": 3.14,
+        "samples": 118,
+        "hit_rate": 53.4,
+        "mean_absolute_error_pct": 2.71,
         "horizon_trading_days": 5,
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
@@ -138,15 +138,15 @@
     {
       "symbol": "NVDA",
       "name": "엔비디아",
-      "last_price": 150.57,
-      "price_date": "2026-12-03",
+      "last_price": 138.81,
+      "price_date": "2026-12-04",
       "signal": "하락 위험",
-      "score": -2,
+      "score": -4,
       "validation": {
         "status": "검증 가능",
-        "samples": 112,
-        "hit_rate": 49.1,
-        "mean_absolute_error_pct": 5.19,
+        "samples": 116,
+        "hit_rate": 48.3,
+        "mean_absolute_error_pct": 4.84,
         "horizon_trading_days": 5,
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
@@ -157,15 +157,15 @@
     {
       "symbol": "SPY",
       "name": "S&P500 ETF",
-      "last_price": 739.18,
-      "price_date": "2026-12-03",
-      "signal": "관망",
-      "score": 0,
+      "last_price": 728.08,
+      "price_date": "2026-12-04",
+      "signal": "하락 위험",
+      "score": -4,
       "validation": {
         "status": "검증 가능",
         "samples": 120,
-        "hit_rate": 52.5,
-        "mean_absolute_error_pct": 1.66,
+        "hit_rate": 54.2,
+        "mean_absolute_error_pct": 1.64,
         "horizon_trading_days": 5,
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
@@ -176,15 +176,15 @@
     {
       "symbol": "QQQ",
       "name": "나스닥100 ETF",
-      "last_price": 672.16,
-      "price_date": "2026-12-03",
+      "last_price": 654.41,
+      "price_date": "2026-12-04",
       "signal": "관망",
       "score": 0,
       "validation": {
         "status": "검증 가능",
-        "samples": 119,
-        "hit_rate": 52.9,
-        "mean_absolute_error_pct": 2.31,
+        "samples": 122,
+        "hit_rate": 53.3,
+        "mean_absolute_error_pct": 2.24,
         "horizon_trading_days": 5,
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
@@ -195,15 +195,15 @@
     {
       "symbol": "^GSPC",
       "name": "S&P500",
-      "last_price": 7405.98,
-      "price_date": "2026-12-03",
-      "signal": "관망",
-      "score": 0,
+      "last_price": 7297.0698,
+      "price_date": "2026-12-04",
+      "signal": "하락 위험",
+      "score": -4,
       "validation": {
         "status": "검증 가능",
-        "samples": 119,
-        "hit_rate": 52.1,
-        "mean_absolute_error_pct": 1.68,
+        "samples": 120,
+        "hit_rate": 54.2,
+        "mean_absolute_error_pct": 1.67,
         "horizon_trading_days": 5,
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
@@ -214,15 +214,15 @@
     {
       "symbol": "^IXIC",
       "name": "나스닥",
-      "last_price": 24773.0195,
-      "price_date": "2026-12-03",
-      "signal": "관망",
-      "score": 0,
+      "last_price": 24186.7793,
+      "price_date": "2026-12-04",
+      "signal": "하락 위험",
+      "score": -2,
       "validation": {
         "status": "검증 가능",
-        "samples": 119,
-        "hit_rate": 50.4,
-        "mean_absolute_error_pct": 2.19,
+        "samples": 121,
+        "hit_rate": 55.4,
+        "mean_absolute_error_pct": 2.21,
         "horizon_trading_days": 5,
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
@@ -233,7 +233,7 @@
     {
       "symbol": "KRW=X",
       "name": "원/달러",
-      "last_price": 1319.0,
+      "last_price": 1318.08,
       "price_date": "2026-12-04",
       "signal": "하락 위험",
       "score": -4,
@@ -252,8 +252,8 @@
     {
       "symbol": "^TNX",
       "name": "미국 10년물 금리 지수",
-      "last_price": 5.076,
-      "price_date": "2026-12-03",
+      "last_price": 5.022,
+      "price_date": "2026-12-04",
       "signal": "상승 관심",
       "score": 2,
       "validation": {
@@ -265,23 +265,23 @@
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 753,
+      "data_points": 754,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     }
   ],
   "news": [
     {
       "source": "연준",
-      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-      "published": "Tue, 1 Dec 2026 21:00:00 GMT",
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "published": "Fri, 4 Dec 2026 21:30:00 GMT",
       "kind": "공식 발표"
     },
     {
       "source": "연준",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-      "published": "Wed, 25 Nov 2026 20:00:00 GMT",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "published": "Tue, 1 Dec 2026 21:00:00 GMT",
       "kind": "공식 발표"
     },
     {
@@ -293,16 +293,16 @@
     },
     {
       "source": "연준",
-      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-      "published": "Tue, 24 Nov 2026 19:00:00 GMT",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "published": "Wed, 25 Nov 2026 20:00:00 GMT",
       "kind": "공식 발표"
     },
     {
       "source": "연준",
-      "title": "Federal Reserve announces College Fed Challenge winners",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
-      "published": "Fri, 20 Nov 2026 21:15:00 GMT",
+      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+      "published": "Tue, 24 Nov 2026 19:00:00 GMT",
       "kind": "공식 발표"
     },
     {
