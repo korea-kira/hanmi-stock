@@ -1,100 +1,100 @@
 {
-  "collected_at_utc": "2026-12-12T07:24:56.533928+00:00",
+  "collected_at_utc": "2026-12-14T12:45:35.301771+00:00",
   "market_data_provider": "Yahoo Finance via yfinance (unofficial, may be delayed)",
   "stocks": [
     {
       "symbol": "005930.KS",
       "name": "삼성전자",
-      "last_price": 175900.0,
-      "price_date": "2026-12-11",
-      "signal": "하락 위험",
-      "score": -4,
-      "validation": {
-        "status": "검증 가능",
-        "samples": 118,
-        "hit_rate": 55.9,
-        "mean_absolute_error_pct": 5.48,
-        "horizon_trading_days": 5,
-        "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
-        "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
-      },
-      "data_points": 730,
-      "price_source": "Yahoo Finance (비공식·지연 가능)"
-    },
-    {
-      "symbol": "000660.KS",
-      "name": "SK하이닉스",
-      "last_price": 1165000.0,
-      "price_date": "2026-12-11",
+      "last_price": 175500.0,
+      "price_date": "2026-12-14",
       "signal": "하락 위험",
       "score": -4,
       "validation": {
         "status": "검증 가능",
         "samples": 110,
-        "hit_rate": 53.6,
-        "mean_absolute_error_pct": 7.53,
+        "hit_rate": 45.5,
+        "mean_absolute_error_pct": 5.65,
         "horizon_trading_days": 5,
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 730,
+      "data_points": 728,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     },
     {
-      "symbol": "035420.KS",
-      "name": "NAVER",
-      "last_price": 159000.0,
-      "price_date": "2026-12-11",
-      "signal": "하락 위험",
-      "score": -4,
-      "validation": {
-        "status": "검증 가능",
-        "samples": 114,
-        "hit_rate": 51.8,
-        "mean_absolute_error_pct": 4.3,
-        "horizon_trading_days": 5,
-        "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
-        "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
-      },
-      "data_points": 730,
-      "price_source": "Yahoo Finance (비공식·지연 가능)"
-    },
-    {
-      "symbol": "^KS11",
-      "name": "코스피",
-      "last_price": 5064.3198,
-      "price_date": "2026-12-11",
-      "signal": "하락 위험",
-      "score": -4,
-      "validation": {
-        "status": "검증 가능",
-        "samples": 118,
-        "hit_rate": 55.1,
-        "mean_absolute_error_pct": 3.71,
-        "horizon_trading_days": 5,
-        "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
-        "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
-      },
-      "data_points": 731,
-      "price_source": "Yahoo Finance (비공식·지연 가능)"
-    },
-    {
-      "symbol": "^KQ11",
-      "name": "코스닥",
-      "last_price": 707.88,
-      "price_date": "2026-12-11",
+      "symbol": "000660.KS",
+      "name": "SK하이닉스",
+      "last_price": 1191000.0,
+      "price_date": "2026-12-14",
       "signal": "관망",
       "score": 0,
       "validation": {
         "status": "검증 가능",
         "samples": 109,
-        "hit_rate": 54.1,
-        "mean_absolute_error_pct": 3.28,
+        "hit_rate": 57.8,
+        "mean_absolute_error_pct": 7.74,
         "horizon_trading_days": 5,
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 731,
+      "data_points": 728,
+      "price_source": "Yahoo Finance (비공식·지연 가능)"
+    },
+    {
+      "symbol": "035420.KS",
+      "name": "NAVER",
+      "last_price": 159600.0,
+      "price_date": "2026-12-14",
+      "signal": "하락 위험",
+      "score": -4,
+      "validation": {
+        "status": "검증 가능",
+        "samples": 104,
+        "hit_rate": 40.4,
+        "mean_absolute_error_pct": 4.8,
+        "horizon_trading_days": 5,
+        "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
+        "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
+      },
+      "data_points": 728,
+      "price_source": "Yahoo Finance (비공식·지연 가능)"
+    },
+    {
+      "symbol": "^KS11",
+      "name": "코스피",
+      "last_price": 5131.2402,
+      "price_date": "2026-12-14",
+      "signal": "관망",
+      "score": 0,
+      "validation": {
+        "status": "검증 가능",
+        "samples": 113,
+        "hit_rate": 54.9,
+        "mean_absolute_error_pct": 3.83,
+        "horizon_trading_days": 5,
+        "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
+        "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
+      },
+      "data_points": 729,
+      "price_source": "Yahoo Finance (비공식·지연 가능)"
+    },
+    {
+      "symbol": "^KQ11",
+      "name": "코스닥",
+      "last_price": 734.17,
+      "price_date": "2026-12-14",
+      "signal": "상승 관심",
+      "score": 2,
+      "validation": {
+        "status": "검증 가능",
+        "samples": 110,
+        "hit_rate": 54.5,
+        "mean_absolute_error_pct": 3.57,
+        "horizon_trading_days": 5,
+        "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
+        "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
+      },
+      "data_points": 729,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     },
     {
@@ -233,20 +233,20 @@
     {
       "symbol": "KRW=X",
       "name": "원/달러",
-      "last_price": 1323.7,
-      "price_date": "2026-12-12",
+      "last_price": 1325.15,
+      "price_date": "2026-12-14",
       "signal": "하락 위험",
       "score": -2,
       "validation": {
         "status": "검증 가능",
-        "samples": 123,
-        "hit_rate": 48.8,
-        "mean_absolute_error_pct": 1.33,
+        "samples": 120,
+        "hit_rate": 50.8,
+        "mean_absolute_error_pct": 1.19,
         "horizon_trading_days": 5,
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 781,
+      "data_points": 778,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     },
     {
