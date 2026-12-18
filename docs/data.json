@@ -1,14 +1,14 @@
 {
-  "collected_at_utc": "2026-12-17T19:32:08.243929+00:00",
+  "collected_at_utc": "2026-12-18T04:11:20.623851+00:00",
   "market_data_provider": "Yahoo Finance via yfinance (unofficial, may be delayed)",
   "stocks": [
     {
       "symbol": "005930.KS",
       "name": "삼성전자",
-      "last_price": 174000.0,
-      "price_date": "2026-12-16",
+      "last_price": 178300.0,
+      "price_date": "2026-12-18",
       "signal": "하락 위험",
-      "score": -4,
+      "score": -2,
       "validation": {
         "status": "검증 가능",
         "samples": 118,
@@ -18,16 +18,16 @@
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 728,
+      "data_points": 730,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     },
     {
       "symbol": "000660.KS",
       "name": "SK하이닉스",
-      "last_price": 1176000.0,
-      "price_date": "2026-12-16",
-      "signal": "하락 위험",
-      "score": -2,
+      "last_price": 1226000.0,
+      "price_date": "2026-12-18",
+      "signal": "상승 관심",
+      "score": 2,
       "validation": {
         "status": "검증 가능",
         "samples": 110,
@@ -37,14 +37,14 @@
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 728,
+      "data_points": 730,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     },
     {
       "symbol": "035420.KS",
       "name": "NAVER",
-      "last_price": 147700.0,
-      "price_date": "2026-12-16",
+      "last_price": 150600.0,
+      "price_date": "2026-12-18",
       "signal": "하락 위험",
       "score": -4,
       "validation": {
@@ -56,33 +56,33 @@
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 728,
+      "data_points": 730,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     },
     {
       "symbol": "^KS11",
       "name": "코스피",
-      "last_price": 5039.6899,
-      "price_date": "2026-12-16",
-      "signal": "하락 위험",
-      "score": -4,
+      "last_price": 5166.8198,
+      "price_date": "2026-12-18",
+      "signal": "상승 관심",
+      "score": 2,
       "validation": {
         "status": "검증 가능",
-        "samples": 117,
-        "hit_rate": 55.6,
-        "mean_absolute_error_pct": 3.7,
+        "samples": 118,
+        "hit_rate": 55.1,
+        "mean_absolute_error_pct": 3.69,
         "horizon_trading_days": 5,
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 729,
+      "data_points": 731,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     },
     {
       "symbol": "^KQ11",
       "name": "코스닥",
-      "last_price": 732.52,
-      "price_date": "2026-12-16",
+      "last_price": 751.62,
+      "price_date": "2026-12-18",
       "signal": "상승 관심",
       "score": 2,
       "validation": {
@@ -94,7 +94,7 @@
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 729,
+      "data_points": 730,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     },
     {
@@ -119,7 +119,7 @@
     {
       "symbol": "MSFT",
       "name": "마이크로소프트",
-      "last_price": 438.7501,
+      "last_price": 439.2,
       "price_date": "2026-12-17",
       "signal": "하락 위험",
       "score": -4,
@@ -138,7 +138,7 @@
     {
       "symbol": "NVDA",
       "name": "엔비디아",
-      "last_price": 137.375,
+      "last_price": 137.77,
       "price_date": "2026-12-17",
       "signal": "하락 위험",
       "score": -2,
@@ -157,10 +157,10 @@
     {
       "symbol": "SPY",
       "name": "S&P500 ETF",
-      "last_price": 715.89,
+      "last_price": 719.14,
       "price_date": "2026-12-17",
-      "signal": "하락 위험",
-      "score": -2,
+      "signal": "관망",
+      "score": 0,
       "validation": {
         "status": "검증 가능",
         "samples": 119,
@@ -176,7 +176,7 @@
     {
       "symbol": "QQQ",
       "name": "나스닥100 ETF",
-      "last_price": 663.145,
+      "last_price": 667.39,
       "price_date": "2026-12-17",
       "signal": "상승 관심",
       "score": 2,
@@ -195,10 +195,10 @@
     {
       "symbol": "^GSPC",
       "name": "S&P500",
-      "last_price": 7167.2402,
+      "last_price": 7196.6001,
       "price_date": "2026-12-17",
-      "signal": "하락 위험",
-      "score": -2,
+      "signal": "관망",
+      "score": 0,
       "validation": {
         "status": "검증 가능",
         "samples": 118,
@@ -214,7 +214,7 @@
     {
       "symbol": "^IXIC",
       "name": "나스닥",
-      "last_price": 24318.0059,
+      "last_price": 24420.1758,
       "price_date": "2026-12-17",
       "signal": "관망",
       "score": 0,
@@ -233,8 +233,8 @@
     {
       "symbol": "KRW=X",
       "name": "원/달러",
-      "last_price": 1341.03,
-      "price_date": "2026-12-17",
+      "last_price": 1344.0699,
+      "price_date": "2026-12-18",
       "signal": "상승 관심",
       "score": 2,
       "validation": {
@@ -246,13 +246,13 @@
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 779,
+      "data_points": 780,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     },
     {
       "symbol": "^TNX",
       "name": "미국 10년물 금리 지수",
-      "last_price": 4.975,
+      "last_price": 4.971,
       "price_date": "2026-12-17",
       "signal": "관망",
       "score": 0,
@@ -270,6 +270,13 @@
     }
   ],
   "news": [
+    {
+      "source": "연준",
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "published": "Thu, 17 Dec 2026 20:30:00 GMT",
+      "kind": "공식 발표"
+    },
     {
       "source": "연준",
       "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
@@ -296,13 +303,6 @@
       "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
       "published": "Thu, 10 Dec 2026 16:45:00 GMT",
-      "kind": "공식 발표"
-    },
-    {
-      "source": "연준",
-      "title": "Federal Reserve issues FOMC statement",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "published": "Wed, 9 Dec 2026 19:00:00 GMT",
       "kind": "공식 발표"
     },
     {
