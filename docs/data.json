@@ -1,14 +1,14 @@
 {
-  "collected_at_utc": "2026-12-23T20:27:56.896140+00:00",
+  "collected_at_utc": "2026-12-24T05:05:08.881455+00:00",
   "market_data_provider": "Yahoo Finance via yfinance (unofficial, may be delayed)",
   "stocks": [
     {
       "symbol": "005930.KS",
       "name": "삼성전자",
-      "last_price": 178900.0,
-      "price_date": "2026-12-22",
-      "signal": "하락 위험",
-      "score": -2,
+      "last_price": 183300.0,
+      "price_date": "2026-12-24",
+      "signal": "관망",
+      "score": 0,
       "validation": {
         "status": "검증 가능",
         "samples": 118,
@@ -18,16 +18,16 @@
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 727,
+      "data_points": 729,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     },
     {
       "symbol": "000660.KS",
       "name": "SK하이닉스",
-      "last_price": 1182000.0,
-      "price_date": "2026-12-22",
-      "signal": "관망",
-      "score": 0,
+      "last_price": 1177000.0,
+      "price_date": "2026-12-24",
+      "signal": "하락 위험",
+      "score": -2,
       "validation": {
         "status": "검증 가능",
         "samples": 109,
@@ -37,16 +37,16 @@
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 727,
+      "data_points": 729,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     },
     {
       "symbol": "035420.KS",
       "name": "NAVER",
-      "last_price": 155800.0,
-      "price_date": "2026-12-22",
+      "last_price": 159000.0,
+      "price_date": "2026-12-24",
       "signal": "하락 위험",
-      "score": -4,
+      "score": -2,
       "validation": {
         "status": "검증 가능",
         "samples": 114,
@@ -56,14 +56,14 @@
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 727,
+      "data_points": 729,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     },
     {
       "symbol": "^KS11",
       "name": "코스피",
-      "last_price": 5290.3398,
-      "price_date": "2026-12-21",
+      "last_price": 5245.8901,
+      "price_date": "2026-12-24",
       "signal": "상승 관심",
       "score": 2,
       "validation": {
@@ -75,14 +75,14 @@
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 727,
+      "data_points": 730,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     },
     {
       "symbol": "^KQ11",
       "name": "코스닥",
-      "last_price": 759.19,
-      "price_date": "2026-12-21",
+      "last_price": 735.44,
+      "price_date": "2026-12-24",
       "signal": "상승 관심",
       "score": 2,
       "validation": {
@@ -94,13 +94,13 @@
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 727,
+      "data_points": 729,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     },
     {
       "symbol": "AAPL",
       "name": "애플",
-      "last_price": 342.325,
+      "last_price": 342.43,
       "price_date": "2026-12-23",
       "signal": "관망",
       "score": 0,
@@ -113,16 +113,16 @@
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 751,
+      "data_points": 752,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     },
     {
       "symbol": "MSFT",
       "name": "마이크로소프트",
-      "last_price": 459.0752,
+      "last_price": 460.21,
       "price_date": "2026-12-23",
-      "signal": "하락 위험",
-      "score": -2,
+      "signal": "관망",
+      "score": 0,
       "validation": {
         "status": "검증 가능",
         "samples": 117,
@@ -132,13 +132,13 @@
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 751,
+      "data_points": 752,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     },
     {
       "symbol": "NVDA",
       "name": "엔비디아",
-      "last_price": 139.685,
+      "last_price": 140.81,
       "price_date": "2026-12-23",
       "signal": "관망",
       "score": 0,
@@ -146,18 +146,18 @@
         "status": "검증 가능",
         "samples": 112,
         "hit_rate": 49.1,
-        "mean_absolute_error_pct": 5.45,
+        "mean_absolute_error_pct": 5.42,
         "horizon_trading_days": 5,
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 751,
+      "data_points": 752,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     },
     {
       "symbol": "SPY",
       "name": "S&P500 ETF",
-      "last_price": 733.13,
+      "last_price": 734.44,
       "price_date": "2026-12-23",
       "signal": "상승 관심",
       "score": 2,
@@ -170,13 +170,13 @@
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 751,
+      "data_points": 752,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     },
     {
       "symbol": "QQQ",
       "name": "나스닥100 ETF",
-      "last_price": 675.6,
+      "last_price": 677.26,
       "price_date": "2026-12-23",
       "signal": "상승 관심",
       "score": 2,
@@ -184,18 +184,18 @@
         "status": "검증 가능",
         "samples": 118,
         "hit_rate": 54.2,
-        "mean_absolute_error_pct": 2.37,
+        "mean_absolute_error_pct": 2.36,
         "horizon_trading_days": 5,
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 751,
+      "data_points": 752,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     },
     {
       "symbol": "^GSPC",
       "name": "S&P500",
-      "last_price": 7363.5,
+      "last_price": 7378.4399,
       "price_date": "2026-12-23",
       "signal": "상승 관심",
       "score": 2,
@@ -208,13 +208,13 @@
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 751,
+      "data_points": 752,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     },
     {
       "symbol": "^IXIC",
       "name": "나스닥",
-      "last_price": 24968.7637,
+      "last_price": 25028.9609,
       "price_date": "2026-12-23",
       "signal": "상승 관심",
       "score": 2,
@@ -222,19 +222,19 @@
         "status": "검증 가능",
         "samples": 119,
         "hit_rate": 51.3,
-        "mean_absolute_error_pct": 2.27,
+        "mean_absolute_error_pct": 2.26,
         "horizon_trading_days": 5,
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 751,
+      "data_points": 752,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     },
     {
       "symbol": "KRW=X",
       "name": "원/달러",
-      "last_price": 1338.17,
-      "price_date": "2026-12-23",
+      "last_price": 1335.08,
+      "price_date": "2026-12-24",
       "signal": "하락 위험",
       "score": -2,
       "validation": {
@@ -246,7 +246,7 @@
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 778,
+      "data_points": 779,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     },
     {
@@ -260,12 +260,12 @@
         "status": "검증 가능",
         "samples": 116,
         "hit_rate": 47.4,
-        "mean_absolute_error_pct": 2.11,
+        "mean_absolute_error_pct": 2.1,
         "horizon_trading_days": 5,
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 751,
+      "data_points": 752,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     }
   ],
