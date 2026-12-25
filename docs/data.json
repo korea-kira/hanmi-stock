@@ -1,5 +1,5 @@
 {
-  "collected_at_utc": "2026-12-25T04:52:56.740638+00:00",
+  "collected_at_utc": "2026-12-25T20:25:30.699605+00:00",
   "market_data_provider": "Yahoo Finance via yfinance (unofficial, may be delayed)",
   "stocks": [
     {
@@ -233,7 +233,7 @@
     {
       "symbol": "KRW=X",
       "name": "원/달러",
-      "last_price": 1333.03,
+      "last_price": 1332.86,
       "price_date": "2026-12-25",
       "signal": "하락 위험",
       "score": -2,
@@ -303,6 +303,41 @@
       "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
       "published": "Fri, 11 Dec 2026 16:00:00 GMT",
+      "kind": "공식 발표"
+    },
+    {
+      "source": "미국 경제분석국",
+      "title": "Personal Income and Outlays, November 2026",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "published": "Wed, 23 Dec 2026 08:30:00 EST",
+      "kind": "공식 발표"
+    },
+    {
+      "source": "미국 경제분석국",
+      "title": "GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+      "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "published": "Wed, 23 Dec 2026 08:30:00 EST",
+      "kind": "공식 발표"
+    },
+    {
+      "source": "미국 경제분석국",
+      "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+      "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+      "published": "Fri, 18 Dec 2026 08:30:00 EST",
+      "kind": "공식 발표"
+    },
+    {
+      "source": "미국 경제분석국",
+      "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
+      "url": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
+      "published": "Thu, 10 Dec 2026 08:30:00 EST",
+      "kind": "공식 발표"
+    },
+    {
+      "source": "미국 경제분석국",
+      "title": "U.S. International Trade in Goods and Services, October 2026",
+      "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+      "published": "Tue, 08 Dec 2026 08:30:00 EST",
       "kind": "공식 발표"
     },
     {
