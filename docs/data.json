@@ -1,5 +1,5 @@
 {
-  "collected_at_utc": "2026-12-31T21:13:27.408415+00:00",
+  "collected_at_utc": "2027-01-01T05:39:16.138287+00:00",
   "market_data_provider": "Yahoo Finance via yfinance (unofficial, may be delayed)",
   "stocks": [
     {
@@ -157,7 +157,7 @@
     {
       "symbol": "SPY",
       "name": "S&P500 ETF",
-      "last_price": 723.37,
+      "last_price": 723.41,
       "price_date": "2026-12-31",
       "signal": "하락 위험",
       "score": -2,
@@ -214,7 +214,7 @@
     {
       "symbol": "^IXIC",
       "name": "나스닥",
-      "last_price": 24493.168,
+      "last_price": 24493.1699,
       "price_date": "2026-12-31",
       "signal": "하락 위험",
       "score": -2,
@@ -233,10 +233,10 @@
     {
       "symbol": "KRW=X",
       "name": "원/달러",
-      "last_price": 1330.47,
-      "price_date": "2026-12-31",
-      "signal": "관망",
-      "score": 0,
+      "last_price": 1326.8,
+      "price_date": "2027-01-01",
+      "signal": "하락 위험",
+      "score": -2,
       "validation": {
         "status": "검증 가능",
         "samples": 121,
@@ -246,7 +246,7 @@
         "method": "60일 이동평균 및 5/20일 추세; 5거래일 비중첩 과거검증",
         "caution": "생존편향·거래비용·슬리피지 미반영. 과거 성과는 미래를 보장하지 않음"
       },
-      "data_points": 778,
+      "data_points": 779,
       "price_source": "Yahoo Finance (비공식·지연 가능)"
     },
     {
